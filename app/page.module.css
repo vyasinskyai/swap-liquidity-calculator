@@ -1,0 +1,341 @@
+.page {
+  min-height: 100vh;
+  color: #f4f7fb;
+  background:
+    radial-gradient(circle at top left, rgba(44, 111, 255, 0.28), transparent 28%),
+    radial-gradient(circle at top right, rgba(0, 214, 201, 0.18), transparent 24%),
+    linear-gradient(180deg, #0b1020 0%, #060911 100%);
+}
+
+.shell {
+  width: min(1200px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0 64px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.heroCard,
+.panel,
+.statCard,
+.summaryCard {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(10, 16, 31, 0.7);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(24px);
+}
+
+.heroCard {
+  border-radius: 28px;
+  padding: 28px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8dc8ff;
+  background: rgba(60, 113, 255, 0.12);
+}
+
+.headline {
+  margin: 18px 0 12px;
+  font-size: clamp(2.25rem, 4vw, 4.25rem);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+}
+
+.subhead {
+  max-width: 48rem;
+  margin: 0;
+  color: #99a9c8;
+  line-height: 1.6;
+}
+
+.heroMeta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.statCard {
+  border-radius: 24px;
+  padding: 24px;
+}
+
+.statLabel {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #7f8caf;
+}
+
+.statValue {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(360px, 0.8fr);
+  gap: 24px;
+}
+
+.panel {
+  border-radius: 28px;
+  padding: 28px;
+}
+
+.panelTitle {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.panelIntro {
+  margin: 8px 0 0;
+  color: #90a1c3;
+}
+
+.modeTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.modeButton {
+  flex: 1 1 180px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.03);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 150ms ease, border-color 150ms ease, background 150ms ease;
+}
+
+.modeButton:hover,
+.modeButton:focus-visible {
+  transform: translateY(-1px);
+  border-color: rgba(84, 176, 255, 0.45);
+}
+
+.modeButtonActive {
+  border-color: rgba(85, 176, 255, 0.52);
+  background: linear-gradient(180deg, rgba(42, 95, 255, 0.22), rgba(9, 18, 38, 0.9));
+}
+
+.modeLabel {
+  display: block;
+  font-weight: 600;
+}
+
+.modeHint {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: #8b9ab9;
+}
+
+.inputGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inputLabel {
+  font-size: 0.9rem;
+  color: #93a4c5;
+}
+
+.field,
+.select {
+  width: 100%;
+  min-height: 56px;
+  padding: 0 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  color: #f4f7fb;
+  outline: none;
+}
+
+.field:focus,
+.select:focus {
+  border-color: rgba(85, 176, 255, 0.52);
+}
+
+.field[disabled] {
+  opacity: 0.55;
+}
+
+.priceRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 160px;
+  gap: 12px;
+  align-items: end;
+}
+
+.button {
+  min-height: 56px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #1c7dff 0%, #03d0c0 100%);
+  color: #04111f;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.helperRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 14px;
+  color: #7f8caf;
+  font-size: 0.92rem;
+}
+
+.summaryStack {
+  display: grid;
+  gap: 16px;
+}
+
+.summaryCard {
+  border-radius: 24px;
+  padding: 22px;
+}
+
+.summaryTitle {
+  margin: 0 0 14px;
+  font-size: 1rem;
+}
+
+.metricList {
+  display: grid;
+  gap: 12px;
+}
+
+.metricRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: #91a3c4;
+}
+
+.metricStrong {
+  color: #f4f7fb;
+  font-weight: 600;
+}
+
+.actionBanner {
+  margin-top: 16px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.actionBuy {
+  border-color: rgba(3, 208, 192, 0.24);
+  background: rgba(3, 208, 192, 0.08);
+}
+
+.actionSell {
+  border-color: rgba(255, 122, 143, 0.24);
+  background: rgba(255, 122, 143, 0.08);
+}
+
+.actionTitle {
+  margin: 0 0 6px;
+  font-size: 0.84rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8fa7ce;
+}
+
+.actionText {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.legend {
+  display: flex;
+  gap: 12px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+  color: #8ea0c0;
+  font-size: 0.9rem;
+}
+
+.legendDot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 8px;
+  border-radius: 999px;
+}
+
+.tokenDot {
+  background: #1c7dff;
+}
+
+.quoteDot {
+  background: #03d0c0;
+}
+
+@media (max-width: 960px) {
+  .hero,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroMeta {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .shell {
+    width: min(100% - 20px, 1200px);
+    padding-top: 20px;
+  }
+
+  .heroCard,
+  .panel,
+  .statCard,
+  .summaryCard {
+    border-radius: 22px;
+  }
+
+  .inputGrid,
+  .priceRow {
+    grid-template-columns: 1fr;
+  }
+}
+
